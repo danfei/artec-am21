@@ -1,0 +1,6 @@
+/work/
+/outputs/
+__pycache__/
+.venv/
+*.o
+/dos/AM21DOS.COM
